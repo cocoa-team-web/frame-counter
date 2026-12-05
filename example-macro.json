@@ -1,0 +1,12 @@
+{
+	"version": 1,
+	"framerate": 240.0,
+	"bot": { "name": "example" },
+	"level": { "id": 0, "name": "example" },
+	"inputs": [
+		{ "frame": 30,  "btn": 1, "2p": false, "down": true },
+		{ "frame": 42,  "btn": 1, "2p": false, "down": false },
+		{ "frame": 90,  "btn": 1, "2p": false, "down": true },
+		{ "frame": 101, "btn": 1, "2p": false, "down": false }
+	]
+}

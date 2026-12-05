@@ -1,0 +1,86 @@
+{
+	"geode": "4.6.0",
+	"gd": {
+		"win": "2.2081",
+		"android": "2.2081"
+	},
+	"id": "cocoa-team-web.frame_counter",
+	"name": "Frame Counter",
+	"version": "v1.1.0",
+	"developer": "cocoa-team-web",
+	"description": "Frame counter with macro loading: shows the current frame, your last click, the next macro click and how far off your click was.",
+	"settings": {
+		"show-counter": {
+			"type": "bool",
+			"name": "Show counter",
+			"default": true
+		},
+		"show-clicks": {
+			"type": "bool",
+			"name": "Show last click",
+			"description": "Frame of your last click, frames since the click before it, and the difference from the macro.",
+			"default": true
+		},
+		"load-macro": {
+			"type": "bool",
+			"name": "Load macro",
+			"default": true
+		},
+		"macro-path": {
+			"type": "file",
+			"name": "Macro file",
+			"description": "JSON macro (GDR format). Leave empty to load <mod save folder>/macros/<level ID>.json for each level.",
+			"default": "",
+			"control": {
+				"dialog": "open",
+				"filters": [
+					{
+						"files": [
+							"*.json"
+						],
+						"description": "Macro (JSON)"
+					}
+				]
+			}
+		},
+		"frame-offset": {
+			"type": "int",
+			"name": "Macro frame offset",
+			"description": "Added to every macro frame. Use it if the macro is shifted by 1 frame.",
+			"default": 0,
+			"min": -10,
+			"max": 10
+		},
+		"corner": {
+			"type": "string",
+			"name": "Corner",
+			"default": "Top left",
+			"one-of": [
+				"Top left",
+				"Top right",
+				"Bottom left",
+				"Bottom right"
+			]
+		},
+		"scale": {
+			"type": "float",
+			"name": "Scale",
+			"default": 0.5,
+			"min": 0.1,
+			"max": 1.5,
+			"control": {
+				"slider": true
+			}
+		},
+		"opacity": {
+			"type": "int",
+			"name": "Opacity",
+			"default": 200,
+			"min": 20,
+			"max": 255,
+			"control": {
+				"slider": true
+			}
+		}
+	}
+}
